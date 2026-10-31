@@ -16,6 +16,7 @@ jobs:
       - run: python tools/validate_migration.py
       - run: python -m pip install -r requirements-ci.txt
       - run: python -m pytest -q tests/test_audit_preservation.py
+      - run: python -m pytest -q tests/test_verified_local_backup.py
       - run: python -m pytest -q tests/test_verified_config_restore.py
       - run: python tools/run_source_tests.py
       - run: python tools/verify_clean_room_git_restore.py
