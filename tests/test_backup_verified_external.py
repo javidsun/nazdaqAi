@@ -91,15 +91,13 @@ def test_fails_if_original_master_sha_wrong(tmp_path, monkeypatch):
 
 
 def test_real_external_checker_rejects_internal_volume(tmp_path, monkeypatch):
-    originals, external = setup(tmp_path, monkeypatch)
+    external = tmp_path / "internal_drive"
+    external.mkdir()
+    example = tmp_path / "original.zip"
+    example.write_bytes(b"original")
     monkeypatch.setattr(tool.sys, "platform", "darwin")
     monkeypatch.setattr(tool, "disk_info", lambda path: {
         "Internal": True, "MountPoint": str(external),
     })
-    # Restore the actual checker, avoiding the synthetic fixture's stub.
-    original_checker = tool.verify_external
-    monkeypatch.undo()
-    monkeypatch.setattr(tool.sys, "platform", "darwin")
-    monkeypatch.setattr(tool, "disk_info", lambda path: {"Internal": True, "MountPoint": str(external)})
     with pytest.raises(ValueError, match="EXTERNAL"):
-        original_checker(external, originals)
+        tool.verify_external(external, {"NASDAQ": example, "RIFT": example})
