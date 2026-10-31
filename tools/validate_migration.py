@@ -22,7 +22,24 @@ for row in manifest['records']:
  data=(root/row['destination']).read_bytes()
  assert len(data)==row['bytes'] and hashlib.sha256(data).hexdigest()==row['sha256'],row['destination']
 assert len(manifest['records'])==manifest['migrated']
-assert {n for n in files if n.startswith('legacy/')}=={x['destination'] for x in manifest['records']}
+original_legacy = {x['destination'] for x in manifest['records']}
+restored_legacy = set()
+receipt_path = root / 'docs/qa/CONFIG_RESTORATION_RECEIPT.json'
+if receipt_path.exists():
+ receipt = json.loads(receipt_path.read_text())
+ assert receipt['status'] == 'RESTORED_FROM_VERIFIED_MASTER_NOT_COMMITTED'
+ assert receipt['master_sha256'] == 'fc14e40d4e473c113a20a19531cc8f9df6d6e88599885f893a643f04b92d08a7'
+ assert len(receipt['restored']) == 13, 'Expected exact 12 config files plus pyproject'
+ for restored in receipt['restored']:
+  destination = restored['destination']
+  assert destination.startswith('legacy/configs/') or destination == 'legacy/pyproject.toml'
+  assert restored['original_member'] == 'NASDAQ_AI_MASTER_v1.8.0/project/' + destination[len('legacy/'):]
+  assert destination not in restored_legacy and destination not in original_legacy
+  contents = (root / destination).read_bytes()
+  assert len(contents) == restored['bytes'] and hashlib.sha256(contents).hexdigest() == restored['sha256']
+  restored_legacy.add(destination)
+ assert 'legacy/configs/feature_catalog.yml' in restored_legacy
+assert {n for n in files if n.startswith('legacy/')} == original_legacy | restored_legacy
 m=json.loads((root/'manifests/MASTER_RELEASES.json').read_text())
 assert m['sun']['mode']=='SHADOW_ONLY' and m['sun']['ensemble_weight']==0
 print(f"PASS tracked-file safety, syntax and byte identity: {manifest['migrated']} legacy files")
