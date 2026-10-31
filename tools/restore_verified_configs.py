@@ -55,8 +55,10 @@ def hash_file(path: Path) -> str:
 def recover(master: Path, repo: Path) -> None:
     master = master.resolve()
     repo = repo.resolve()
-    if master.name != MASTER_NAME:
-        raise ValueError(f"Unexpected archive filename: {master.name}")
+    if master.suffix.lower() != ".zip":
+        raise ValueError("Master archive must be a ZIP file")
+    # Renamed Downloads such as "(1).zip" are accepted ONLY if the entire
+    # original canonical ZIP passes the immutable SHA-256 check below.
     if not (repo / "manifests" / "MASTER_RELEASES.json").is_file():
         raise ValueError(f"Not the NASDAQ research Git worktree: {repo}")
     actual = hash_file(master)
