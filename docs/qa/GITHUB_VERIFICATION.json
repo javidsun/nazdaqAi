@@ -1,0 +1,14 @@
+{
+  "commit": "5871c9eeab2b6eb7379dd1e07ebad233095e0ce4",
+  "file_count": 211,
+  "legacy_count": 182,
+  "blob_hashes_matched": 211,
+  "truncated": false,
+  "status": "PASS_REMOTE_BLOB_IDENTITY",
+  "visibility": "private",
+  "pr": 2,
+  "base_pr": 1,
+  "merged": false,
+  "scope": "Verification of initial migration head; later CI configuration commits do not change legacy bytes.",
+  "ci_observation": "Run 41155920137 failed before tests: setup-python cache discovery expected requirements.txt or pyproject.toml. Fixed by explicit cache-dependency-path: requirements-ci.txt."
+}
