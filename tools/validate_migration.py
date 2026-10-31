@@ -5,7 +5,7 @@ root=Path(__file__).resolve().parents[1]
 manifest=json.loads((root/'manifests/SOURCE_MIGRATION.json').read_text())
 assert manifest['status']=='SOURCE_ONLY_MIGRATED'
 files=subprocess.check_output(['git','ls-files','-z'],cwd=root).decode().split('\0')
-allowed={'.py','.md','.json','.yaml','.yml','.txt','.sh','.gitignore'}
+allowed={'.py','.md','.json','.yaml','.yml','.txt','.sh','.toml','.gitignore'}
 secret=re.compile(rb'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----|gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{30,}|AKIA[0-9A-Z]{16}')
 for name in filter(None,files):
  p=root/name
