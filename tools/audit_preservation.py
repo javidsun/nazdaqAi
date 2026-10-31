@@ -62,9 +62,12 @@ def inspect(label: str, filename: Path, *, crc: bool = False) -> dict:
     if not path.is_file():
         result["reason"] = "FILE_NOT_FOUND"
         return result
-    if path.name != spec["filename"]:
-        result["reason"] = "UNEXPECTED_FILENAME"
+    # Browser downloads may append (1), (2), etc. The full SHA-256 below,
+    # not the user-controlled basename, is the authoritative identity check.
+    if path.suffix.lower() != ".zip":
+        result["reason"] = "NOT_A_ZIP_FILENAME"
         return result
+    result["download_name_variant"] = path.name != spec["filename"]
     result["bytes"] = path.stat().st_size
     if result["bytes"] != spec["size"]:
         result["reason"] = "SIZE_MISMATCH"
