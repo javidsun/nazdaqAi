@@ -19,6 +19,7 @@ jobs:
       - run: python -m pytest -q tests/test_verified_local_backup.py
       - run: python -m pytest -q tests/test_verified_config_restore.py
       - run: python -m pytest -q tests/test_inventory_preservation_assets.py
+      - run: python -m pytest -q tests/test_backup_verified_external.py
       - run: python -m pytest -q tests/test_finish_preservation_without_work.py
       - run: python tools/run_source_tests.py
       - run: python tools/verify_clean_room_git_restore.py
