@@ -90,9 +90,11 @@ def assert_safe_git_branch(repo: Path) -> None:
         raise ValueError(f"Switch to existing {BRANCH} before --push")
     if git(["status", "--porcelain"], cwd=repo):
         raise ValueError("Git worktree must be clean before automatic commit/push")
-    if git(["remote", "get-url", "origin"], cwd=repo).rstrip("/").endswith(
-            ("javidsun/nazdaqAi", "javidsun/nazdaqAi.git")) is False:
-        raise ValueError("Origin is not expected private NASDAQ repository")
+    import re
+    remote = git(["remote", "get-url", "origin"], cwd=repo)
+    expected = r"(?:git@github[.]com:|https://github[.]com/|ssh://git@github[.]com/)javidsun/nazdaqAi(?:[.]git)?/?"
+    if re.fullmatch(expected, remote) is None:
+        raise ValueError("Origin is not the expected GitHub host and private NASDAQ repository")
 
 def save_report(repo: Path, results: dict) -> Path:
     dest = repo / "docs/qa/MASTER_PRESERVATION_VERIFICATION.json"
