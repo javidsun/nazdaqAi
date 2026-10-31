@@ -80,3 +80,29 @@ def test_missing_masters_rejected(tmp_path):
     (repo / "manifests/MASTER_RELEASES.json").write_text("{}")
     with pytest.raises(FileNotFoundError, match="No canonical Master"):
         tool.finish(repo, None, None)
+
+def test_push_refuses_malicious_lookalike_remote(tmp_path, monkeypatch):
+    def fake_git(args, *, cwd):
+        if args[:2] == ["branch", "--show-current"]:
+            return tool.BRANCH
+        if args[:2] == ["status", "--porcelain"]:
+            return ""
+        if args[:3] == ["remote", "get-url", "origin"]:
+            return "https://example.org/fake/javidsun/nazdaqAi.git"
+        raise AssertionError(args)
+    monkeypatch.setattr(tool, "git", fake_git)
+    with pytest.raises(ValueError, match="expected GitHub host"):
+        tool.assert_safe_git_branch(tmp_path)
+
+
+def test_push_accepts_only_exact_authenticated_github_origin(tmp_path, monkeypatch):
+    def fake_git(args, *, cwd):
+        if args[:2] == ["branch", "--show-current"]:
+            return tool.BRANCH
+        if args[:2] == ["status", "--porcelain"]:
+            return ""
+        if args[:3] == ["remote", "get-url", "origin"]:
+            return "git@github.com:javidsun/nazdaqAi.git"
+        raise AssertionError(args)
+    monkeypatch.setattr(tool, "git", fake_git)
+    tool.assert_safe_git_branch(tmp_path)
