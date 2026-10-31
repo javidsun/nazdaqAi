@@ -1,0 +1,273 @@
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_current_available_event
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_duplicate_rejected
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_five_buckets
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_fusion_bounds
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_future_rejected
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_horizons
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_missing_not_zero
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_no_future_timestamp_in_buckets
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_reject_naive_timestamp
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_reject_source_before_publication
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_sec_manifest_counts
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_signed_polarity
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_strict_old_boundary
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_unordered_sessions
+migration/repos/nazdaqAi/legacy/tests/test_aeft_formula.py::AeftCausalityTests::test_zero_gate
+migration/repos/nazdaqAi/legacy/tests/test_backtesting.py::test_flat_prices_net_cost_losses_are_not_inflated
+migration/repos/nazdaqAi/legacy/tests/test_backtesting.py::test_no_trade_stays_cash_and_benchmark_is_independent
+migration/repos/nazdaqAi/legacy/tests/test_backtesting.py::test_horizon_exit_after_full_h_sessions_and_no_reentry_on_exit_bar
+migration/repos/nazdaqAi/legacy/tests/test_backtesting.py::test_cannot_use_last_signals_without_known_pre_holdout_exit
+migration/repos/nazdaqAi/legacy/tests/test_backtesting.py::test_modifying_holdout_prices_has_no_effect_on_results
+migration/repos/nazdaqAi/legacy/tests/test_backtesting.py::test_open_not_same_day_close_and_signal_next_session_only
+migration/repos/nazdaqAi/legacy/tests/test_backtesting.py::test_bad_signal_maturity_fails_closed
+migration/repos/nazdaqAi/legacy/tests/test_backtesting.py::test_costs_reduce_net_returns_vs_cost_free
+migration/repos/nazdaqAi/legacy/tests/test_backtesting.py::test_ledger_drawdown
+migration/repos/nazdaqAi/legacy/tests/test_backtesting.py::test_reject_bad_bars
+migration/repos/nazdaqAi/legacy/tests/test_backtesting.py::test_reject_unsafe_config
+migration/repos/nazdaqAi/legacy/tests/test_backtesting.py::test_real_or_modified_fixture_not_accepted
+migration/repos/nazdaqAi/legacy/tests/test_backtesting.py::test_f3_and_f4_prediction_hashes_verified
+migration/repos/nazdaqAi/legacy/tests/test_backtesting.py::test_full_pipeline_report_is_deterministic_and_no_profit_promotion
+migration/repos/nazdaqAi/legacy/tests/test_challengers.py::test_safe_holdout_maturity_boundary_and_matched_f3[1]
+migration/repos/nazdaqAi/legacy/tests/test_challengers.py::test_safe_holdout_maturity_boundary_and_matched_f3[3]
+migration/repos/nazdaqAi/legacy/tests/test_challengers.py::test_safe_holdout_maturity_boundary_and_matched_f3[5]
+migration/repos/nazdaqAi/legacy/tests/test_challengers.py::test_full_run_is_deterministic
+migration/repos/nazdaqAi/legacy/tests/test_challengers.py::test_challenger_single_class_fallback
+migration/repos/nazdaqAi/legacy/tests/test_challengers.py::test_reject_tampered_f3_predictions
+migration/repos/nazdaqAi/legacy/tests/test_challengers.py::test_reject_tampered_f3_report
+migration/repos/nazdaqAi/legacy/tests/test_challengers.py::test_reject_silent_feature_addition
+migration/repos/nazdaqAi/legacy/tests/test_challengers.py::test_reject_unsafe_live_switch
+migration/repos/nazdaqAi/legacy/tests/test_challengers.py::test_holdout_label_mutation_does_not_change_challenger_predictions
+migration/repos/nazdaqAi/legacy/tests/test_challengers.py::test_predicted_probs_do_not_consume_targets_on_test_rows
+migration/repos/nazdaqAi/legacy/tests/test_document_inventory.py::test_all_adr_sections_split_losslessly
+migration/repos/nazdaqAi/legacy/tests/test_document_inventory.py::test_all_docs_and_report_markdown_mirrored
+migration/repos/nazdaqAi/legacy/tests/test_dual_source_backtest.py::test_reconstructs_raw_and_detects_adjustment_jump
+migration/repos/nazdaqAi/legacy/tests/test_dual_source_backtest.py::test_changed_source_digest_fails_closed
+migration/repos/nazdaqAi/legacy/tests/test_dual_source_backtest.py::test_vendor_session_mismatch_fails_closed
+migration/repos/nazdaqAi/legacy/tests/test_dual_source_backtest.py::test_invalid_raw_close_fails_closed
+migration/repos/nazdaqAi/legacy/tests/test_dual_source_backtest.py::test_signal_next_open_not_same_close_and_dividend
+migration/repos/nazdaqAi/legacy/tests/test_dual_source_backtest.py::test_costs_reduce_gains_and_benchmark_counts_dividends
+migration/repos/nazdaqAi/legacy/tests/test_dual_source_backtest.py::test_holdout_target_fails_closed
+migration/repos/nazdaqAi/legacy/tests/test_dual_source_backtest.py::test_threshold_abstains
+migration/repos/nazdaqAi/legacy/tests/test_ensemble_forward.py::test_four_model_freeze_and_forward_router_with_controlled_input
+migration/repos/nazdaqAi/legacy/tests/test_ensemble_forward.py::test_registry_tampering_denied
+migration/repos/nazdaqAi/legacy/tests/test_ensemble_forward.py::test_policy_exactly_four
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_catalog_contract
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_feature_order_and_earliest_usable_row
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_matured_label_rows[1-76]
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_matured_label_rows[3-74]
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_matured_label_rows[5-72]
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_labels_match_actual_future_closes[1]
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_labels_match_actual_future_closes[3]
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_labels_match_actual_future_closes[5]
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_catalog_formula_against_independent_reference[return_1d-<lambda>]
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_catalog_formula_against_independent_reference[return_3d-<lambda>]
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_catalog_formula_against_independent_reference[return_5d-<lambda>]
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_catalog_formula_against_independent_reference[volatility_5d-<lambda>]
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_catalog_formula_against_independent_reference[ma5_gap-<lambda>]
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_catalog_formula_against_independent_reference[intraday_range-<lambda>]
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_catalog_formula_against_independent_reference[volume_ratio5-<lambda>]
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_append_future_bar_cannot_change_past_features
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_future_labels_do_not_appear_before_maturity
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_no_bars_in_input
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_unknown_feature_operation_rejected
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_catalog_disallows_lookahead
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_output_manifest_records_catalog_hash
+migration/repos/nazdaqAi/legacy/tests/test_features.py::test_price_basis_must_be_explicit
+migration/repos/nazdaqAi/legacy/tests/test_fetch_qqq.py::test_provider_csv_keeps_raw_plus_adjustment
+migration/repos/nazdaqAi/legacy/tests/test_fetch_qqq.py::test_adjusted_ohlcv_is_consistent_and_different_from_raw
+migration/repos/nazdaqAi/legacy/tests/test_fetch_qqq.py::test_reject_missing_vendor_adjustment
+migration/repos/nazdaqAi/legacy/tests/test_fetch_qqq.py::test_reject_invalid_vendor_data
+migration/repos/nazdaqAi/legacy/tests/test_fetch_qqq.py::test_calendar_detects_holiday_gap
+migration/repos/nazdaqAi/legacy/tests/test_full_e2e_smoke.py::test_complete_pipeline_and_research_gate_on_synthetic_only
+migration/repos/nazdaqAi/legacy/tests/test_g1_regressions.py::test_buy_hold_not_entitled_to_ex_date_dividend_on_entry_open
+migration/repos/nazdaqAi/legacy/tests/test_g1_regressions.py::test_simulator_never_accepts_invalid_forecast_probability[nan]
+migration/repos/nazdaqAi/legacy/tests/test_g1_regressions.py::test_simulator_never_accepts_invalid_forecast_probability[inf]
+migration/repos/nazdaqAi/legacy/tests/test_g1_regressions.py::test_simulator_never_accepts_invalid_forecast_probability[-0.01]
+migration/repos/nazdaqAi/legacy/tests/test_g1_regressions.py::test_simulator_never_accepts_invalid_forecast_probability[1.01]
+migration/repos/nazdaqAi/legacy/tests/test_g1_regressions.py::test_out_of_order_forecast_rejected_in_both_ledgers
+migration/repos/nazdaqAi/legacy/tests/test_g2_artifact_integrity.py::test_valid_shape_can_pass_only_with_fixture_sha_substitution
+migration/repos/nazdaqAi/legacy/tests/test_g2_artifact_integrity.py::test_tampered_output_file_is_rejected
+migration/repos/nazdaqAi/legacy/tests/test_g2_artifact_integrity.py::test_missing_output_is_rejected
+migration/repos/nazdaqAi/legacy/tests/test_g2_artifact_integrity.py::test_extra_uncommitted_artifact_is_rejected
+migration/repos/nazdaqAi/legacy/tests/test_g2_artifact_integrity.py::test_manifest_omission_is_rejected
+migration/repos/nazdaqAi/legacy/tests/test_g2_artifact_integrity.py::test_nan_and_invalid_accounting_are_rejected
+migration/repos/nazdaqAi/legacy/tests/test_g2_artifact_integrity.py::test_offline_runner_missing_real_sources_generates_blocked_receipt
+migration/repos/nazdaqAi/legacy/tests/test_g2_artifact_integrity.py::test_runner_rejects_stale_output_directory_before_training
+migration/repos/nazdaqAi/legacy/tests/test_g2_execution_target.py::test_labels_use_next_open_and_are_matured_not_close_close[1]
+migration/repos/nazdaqAi/legacy/tests/test_g2_execution_target.py::test_labels_use_next_open_and_are_matured_not_close_close[3]
+migration/repos/nazdaqAi/legacy/tests/test_g2_execution_target.py::test_labels_use_next_open_and_are_matured_not_close_close[5]
+migration/repos/nazdaqAi/legacy/tests/test_g2_execution_target.py::test_future_changes_may_change_labels_but_never_past_features
+migration/repos/nazdaqAi/legacy/tests/test_g2_execution_target.py::test_overlapping_label_must_not_be_available_at_fold_start
+migration/repos/nazdaqAi/legacy/tests/test_g2_execution_target.py::test_cost_can_flip_label_from_up_to_down
+migration/repos/nazdaqAi/legacy/tests/test_g2_execution_target.py::test_dates_mismatch_fail_closed
+migration/repos/nazdaqAi/legacy/tests/test_g2_execution_target.py::test_dividend_received_only_if_held_across_ex_date
+migration/repos/nazdaqAi/legacy/tests/test_g2_execution_target.py::test_dividend_missing_or_invalid_is_rejected
+migration/repos/nazdaqAi/legacy/tests/test_g3_1_release_evidence.py::test_master_history_raw_evidence_and_original_40_csvs_preserved
+migration/repos/nazdaqAi/legacy/tests/test_g3_1_release_evidence.py::test_report_index_lists_every_current_report_with_sha
+migration/repos/nazdaqAi/legacy/tests/test_g3_2_experiments.py::test_prespecified_feature_sets_and_holdout_lock
+migration/repos/nazdaqAi/legacy/tests/test_g3_2_experiments.py::test_stored_evidence_sha_and_no_holdout
+migration/repos/nazdaqAi/legacy/tests/test_g3_2_experiments.py::test_original_ledgers_reconstruct_full_g3_economic_parity
+migration/repos/nazdaqAi/legacy/tests/test_g3_2_experiments.py::test_sha_tampering_rejected
+migration/repos/nazdaqAi/legacy/tests/test_g3_2_experiments.py::test_missing_pinned_sources_fail_closed
+migration/repos/nazdaqAi/legacy/tests/test_g3_2_experiments.py::test_matured_labels_and_feature_ablation_train_oof_stubs
+migration/repos/nazdaqAi/legacy/tests/test_g3_2_experiments.py::test_cost_stress_precomputed_output_no_holdout_or_model_promotion
+migration/repos/nazdaqAi/legacy/tests/test_g3_2_experiments.py::test_economic_changed_signal_results_2021_2024_are_real_dev_replay
+migration/repos/nazdaqAi/legacy/tests/test_g3_2_experiments.py::test_actual_logistic_fit_uses_provided_feature_subset_only
+migration/repos/nazdaqAi/legacy/tests/test_g3_2_experiments.py::test_v1_2_full_release_chain_and_parent_archive
+migration/repos/nazdaqAi/legacy/tests/test_g3_2_reconcile_integration_regression.py::test_original_reconcile_contract_integration_all_horizons
+migration/repos/nazdaqAi/legacy/tests/test_g3_2_reconcile_integration_regression.py::test_original_reconcile_contract_is_three_elements
+migration/repos/nazdaqAi/legacy/tests/test_g3_2_uploaded_real_evidence.py::test_uploaded_original_ablation_bundle_72_probabilities_and_no_holdout
+migration/repos/nazdaqAi/legacy/tests/test_g3_2_uploaded_real_evidence.py::test_mutated_user_zip_fails_closed
+migration/repos/nazdaqAi/legacy/tests/test_g3_3_secondary_economic_audit.py::test_reconstruct_pinned_missing_cash_event_and_original_full_portfolio
+migration/repos/nazdaqAi/legacy/tests/test_g3_3_secondary_economic_audit.py::test_three_accounting_engines_agree_for_new_ablated_candidate
+migration/repos/nazdaqAi/legacy/tests/test_g3_3_secondary_economic_audit.py::test_fail_closed_missing_history_and_dividend_disagreement
+migration/repos/nazdaqAi/legacy/tests/test_g3_3_secondary_economic_audit.py::test_statistics_familywise_max_rather_than_best_of_72
+migration/repos/nazdaqAi/legacy/tests/test_g3_4_shadow_forward.py::test_end_to_end_append_and_verify
+migration/repos/nazdaqAi/legacy/tests/test_g3_4_shadow_forward.py::test_prevents_pre_freeze_signal_and_same_day_assumption
+migration/repos/nazdaqAi/legacy/tests/test_g3_4_shadow_forward.py::test_frozen_training_rejects_holdout
+migration/repos/nazdaqAi/legacy/tests/test_g3_4_shadow_forward.py::test_refuse_stale_duplicate_invalid_feed
+migration/repos/nazdaqAi/legacy/tests/test_g3_4_shadow_forward.py::test_journal_no_backfill_or_rewrite
+migration/repos/nazdaqAi/legacy/tests/test_g3_4_shadow_forward.py::test_bars_cannot_contain_missing_exchange_session
+migration/repos/nazdaqAi/legacy/tests/test_g3_4_shadow_forward.py::test_noncanonical_snapshot_rejected
+migration/repos/nazdaqAi/legacy/tests/test_g3_metrics.py::test_known_daily_returns_drawdown_and_net
+migration/repos/nazdaqAi/legacy/tests/test_g3_metrics.py::test_reject_false_capital_ledger_and_nonfinite
+migration/repos/nazdaqAi/legacy/tests/test_g3_metrics.py::test_holdout_is_closed_on_equity
+migration/repos/nazdaqAi/legacy/tests/test_g3_metrics.py::test_probability_perfect_calibration_and_brier
+migration/repos/nazdaqAi/legacy/tests/test_g3_metrics.py::test_probability_reject_out_of_range_and_holdout
+migration/repos/nazdaqAi/legacy/tests/test_g3_metrics.py::test_trades_profit_factor_and_identity
+migration/repos/nazdaqAi/legacy/tests/test_g3_metrics.py::test_buyhold_curve_exact_dividend_eligibility
+migration/repos/nazdaqAi/legacy/tests/test_g3_metrics.py::test_no_fabricated_report_when_source_missing
+migration/repos/nazdaqAi/legacy/tests/test_g3_metrics.py::test_bootstrap_alignment_and_comparator
+migration/repos/nazdaqAi/legacy/tests/test_g3_metrics.py::test_full_g3_evaluator_positive_gate_path_is_exercised_with_only_synthetic_data
+migration/repos/nazdaqAi/legacy/tests/test_g3_metrics.py::test_bonferroni_two_sided_tail_probability_and_coverage
+migration/repos/nazdaqAi/legacy/tests/test_knowledge.py::test_yaml_schema_and_integrity
+migration/repos/nazdaqAi/legacy/tests/test_knowledge.py::test_mirror_is_lossless_and_bound_to_markdown
+migration/repos/nazdaqAi/legacy/tests/test_knowledge.py::test_schema_blocks_unsupported_evidence_state
+migration/repos/nazdaqAi/legacy/tests/test_knowledge.py::test_active_scope_and_status_are_not_confused
+migration/repos/nazdaqAi/legacy/tests/test_knowledge.py::test_validator_rejects_stale_markdown_mirror
+migration/repos/nazdaqAi/legacy/tests/test_market_source_audit.py::test_adjusted_price_rejected
+migration/repos/nazdaqAi/legacy/tests/test_market_source_audit.py::test_raw_price_not_vendor_certified
+migration/repos/nazdaqAi/legacy/tests/test_market_source_audit.py::test_modern_anchor
+migration/repos/nazdaqAi/legacy/tests/test_market_source_audit.py::test_missing_anchor_prevents_approval
+migration/repos/nazdaqAi/legacy/tests/test_market_source_audit.py::test_bad_historical_basis_blocks
+migration/repos/nazdaqAi/legacy/tests/test_master_evidence_archive.py::test_import_is_append_only_and_idempotent
+migration/repos/nazdaqAi/legacy/tests/test_master_evidence_archive.py::test_missing_or_tampered_evidence_is_rejected
+migration/repos/nazdaqAi/legacy/tests/test_master_evidence_archive.py::test_zip_slip_and_duplicate_members_are_rejected
+migration/repos/nazdaqAi/legacy/tests/test_native_preflight.py::test_native_imports_pass_with_matching_runtime
+migration/repos/nazdaqAi/legacy/tests/test_native_preflight.py::test_mac_openmp_error_is_actionable_and_fails_closed
+migration/repos/nazdaqAi/legacy/tests/test_native_preflight.py::test_unrelated_failure_is_not_misdiagnosed_as_openmp
+migration/repos/nazdaqAi/legacy/tests/test_native_preflight.py::test_openmp_error_on_linux_does_not_offer_brew
+migration/repos/nazdaqAi/legacy/tests/test_native_preflight.py::test_preflight_is_first_research_gate_in_one_command_runner
+migration/repos/nazdaqAi/legacy/tests/test_native_preflight.py::test_cli_writes_evidence_with_real_native_dependencies
+migration/repos/nazdaqAi/legacy/tests/test_pinned_source_bootstrap.py::test_two_pinned_sources_are_saved_and_offline_reverified
+migration/repos/nazdaqAi/legacy/tests/test_pinned_source_bootstrap.py::test_rest_fallback_after_network_failure
+migration/repos/nazdaqAi/legacy/tests/test_pinned_source_bootstrap.py::test_bad_data_on_both_transports_fails_without_partial_write
+migration/repos/nazdaqAi/legacy/tests/test_pinned_source_bootstrap.py::test_existing_corrupted_file_fails_closed_without_overwrite
+migration/repos/nazdaqAi/legacy/tests/test_pinned_source_bootstrap.py::test_invalid_git_rest_sha_rejected
+migration/repos/nazdaqAi/legacy/tests/test_pinned_source_bootstrap.py::test_staged_existing_valid_is_untouched_if_second_source_fails
+migration/repos/nazdaqAi/legacy/tests/test_pinned_source_bootstrap.py::test_bootstrap_cli_network_failure_writes_machine_readable_blocked_status
+migration/repos/nazdaqAi/legacy/tests/test_pinned_source_bootstrap.py::test_original_source_pins_are_the_declared_full_github_blobs
+migration/repos/nazdaqAi/legacy/tests/test_pinned_source_bootstrap.py::test_https_transport_uses_certifi_with_verification_enabled
+migration/repos/nazdaqAi/legacy/tests/test_pinned_source_bootstrap.py::test_https_transport_allows_explicit_approved_ca_bundle
+migration/repos/nazdaqAi/legacy/tests/test_pinned_source_bootstrap.py::test_https_transport_rejects_missing_private_ca
+migration/repos/nazdaqAi/legacy/tests/test_pinned_source_bootstrap.py::test_https_transport_rejects_non_github_or_non_https
+migration/repos/nazdaqAi/legacy/tests/test_quality.py::test_exact_clean_bar
+migration/repos/nazdaqAi/legacy/tests/test_quality.py::test_reject_bad_low_high
+migration/repos/nazdaqAi/legacy/tests/test_quality.py::test_reject_negative_volume
+migration/repos/nazdaqAi/legacy/tests/test_quality.py::test_reject_float_volume
+migration/repos/nazdaqAi/legacy/tests/test_quality.py::test_reject_nonfinite
+migration/repos/nazdaqAi/legacy/tests/test_quality.py::test_reject_duplicate_and_unsorted
+migration/repos/nazdaqAi/legacy/tests/test_quality.py::test_reject_future_cutoff
+migration/repos/nazdaqAi/legacy/tests/test_quality.py::test_reject_weekend
+migration/repos/nazdaqAi/legacy/tests/test_quality.py::test_reject_empty
+migration/repos/nazdaqAi/legacy/tests/test_quality.py::test_reject_missing_columns
+migration/repos/nazdaqAi/legacy/tests/test_quality.py::test_reject_duplicate_columns
+migration/repos/nazdaqAi/legacy/tests/test_quality.py::test_reject_inconsistent_adj
+migration/repos/nazdaqAi/legacy/tests/test_real_e2e_ledger.py::test_independent_ledger_matches_original_for_horizons[1]
+migration/repos/nazdaqAi/legacy/tests/test_real_e2e_ledger.py::test_independent_ledger_matches_original_for_horizons[3]
+migration/repos/nazdaqAi/legacy/tests/test_real_e2e_ledger.py::test_independent_ledger_matches_original_for_horizons[5]
+migration/repos/nazdaqAi/legacy/tests/test_real_e2e_ledger.py::test_dividend_entitlement_only_after_prior_close
+migration/repos/nazdaqAi/legacy/tests/test_real_e2e_ledger.py::test_large_transposed_target_fails_closed
+migration/repos/nazdaqAi/legacy/tests/test_real_e2e_ledger.py::test_checksum_does_not_silently_accept_fixture
+migration/repos/nazdaqAi/legacy/tests/test_real_e2e_ledger.py::test_accounting_divergence_blocks_research_release
+migration/repos/nazdaqAi/legacy/tests/test_real_e2e_ledger.py::test_missing_rows_dont_default_to_future_price
+migration/repos/nazdaqAi/legacy/tests/test_real_e2e_ledger.py::test_no_trade_has_real_10k_cash_book
+migration/repos/nazdaqAi/legacy/tests/test_real_research.py::test_source_git_blob_validation
+migration/repos/nazdaqAi/legacy/tests/test_real_research.py::test_calendar_and_ohlc_quality
+migration/repos/nazdaqAi/legacy/tests/test_real_research.py::test_training_and_no_holdout_leakage
+migration/repos/nazdaqAi/legacy/tests/test_regimes.py::test_warmup_refuses_entry
+migration/repos/nazdaqAi/legacy/tests/test_regimes.py::test_stress_detection_from_data_no_future
+migration/repos/nazdaqAi/legacy/tests/test_regimes.py::test_policy_preserves_probabilities_and_abstains
+migration/repos/nazdaqAi/legacy/tests/test_regimes.py::test_missing_state_fails_closed
+migration/repos/nazdaqAi/legacy/tests/test_regimes.py::test_locked_holdout_rejected
+migration/repos/nazdaqAi/legacy/tests/test_regimes.py::test_invalid_config_rejected
+migration/repos/nazdaqAi/legacy/tests/test_regimes.py::test_invalid_sorted_data
+migration/repos/nazdaqAi/legacy/tests/test_regimes.py::test_gate_no_trade_and_same_open_prohibited
+migration/repos/nazdaqAi/legacy/tests/test_regimes.py::test_integration_entry_gate_compares_same_price_basis
+migration/repos/nazdaqAi/legacy/tests/test_regimes.py::test_regime_detection_beyond_holdout_cannot_be_used_to_gate_holdout
+migration/repos/nazdaqAi/legacy/tests/test_release_gate.py::test_no_data_is_not_research_success
+migration/repos/nazdaqAi/legacy/tests/test_release_gate.py::test_fake_report_is_rejected_even_if_it_says_verified
+migration/repos/nazdaqAi/legacy/tests/test_release_gate.py::test_invalid_integrity_is_rejected
+migration/repos/nazdaqAi/legacy/tests/test_reward_router.py::test_reward_and_punishment_prioritize_success
+migration/repos/nazdaqAi/legacy/tests/test_reward_router.py::test_negative_performance_penalizes_bad_long
+migration/repos/nazdaqAi/legacy/tests/test_reward_router.py::test_cold_start_is_equal_and_not_champion
+migration/repos/nazdaqAi/legacy/tests/test_reward_router.py::test_forecast_cannot_be_retroactively_registered
+migration/repos/nazdaqAi/legacy/tests/test_reward_router.py::test_no_reward_until_matured
+migration/repos/nazdaqAi/legacy/tests/test_reward_router.py::test_wrong_source_or_forecast_receipt_rejected
+migration/repos/nazdaqAi/legacy/tests/test_reward_router.py::test_tampered_record_fails_closed
+migration/repos/nazdaqAi/legacy/tests/test_reward_router.py::test_missing_model_fails_closed
+migration/repos/nazdaqAi/legacy/tests/test_reward_router.py::test_duplicate_immutable_not_overwritten
+migration/repos/nazdaqAi/legacy/tests/test_reward_router.py::test_horizon_isolated
+migration/repos/nazdaqAi/legacy/tests/test_reward_router.py::test_asof_ignores_unobserved_settlement
+migration/repos/nazdaqAi/legacy/tests/test_reward_router.py::test_score_capped_when_one_model_dominates
+migration/repos/nazdaqAi/legacy/tests/test_reward_router.py::test_bad_policy_rejects_broker_or_auto_promotion
+migration/repos/nazdaqAi/legacy/tests/test_reward_router.py::test_route_research_only
+migration/repos/nazdaqAi/legacy/tests/test_snapshots.py::test_manifest_and_replay
+migration/repos/nazdaqAi/legacy/tests/test_snapshots.py::test_reject_tampered_snapshot
+migration/repos/nazdaqAi/legacy/tests/test_snapshots.py::test_provenance_cannot_change_on_replay
+migration/repos/nazdaqAi/legacy/tests/test_snapshots.py::test_bad_input_cannot_leave_partial_snapshot
+migration/repos/nazdaqAi/legacy/tests/test_snapshots.py::test_cli_happy_path
+migration/repos/nazdaqAi/legacy/tests/test_snapshots.py::test_cli_fail_closed
+
+==================================== ERRORS ====================================
+_ ERROR collecting migration/repos/nazdaqAi/legacy/tests/test_architecture_contract_v19.py _
+ImportError while importing test module '/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/tests/test_architecture_contract_v19.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+migration/repos/nazdaqAi/legacy/tests/test_architecture_contract_v19.py:2: in <module>
+    from architecture_contract import validate_forecast,validate_baseline_registry,AdmissionError,BASE_MODELS,HORIZONS
+E   ModuleNotFoundError: No module named 'architecture_contract'
+___ ERROR collecting migration/repos/nazdaqAi/legacy/tests/test_baselines.py ___
+migration/repos/nazdaqAi/legacy/tests/test_baselines.py:19: in <module>
+    FEATURES = [x['id'] for x in load_catalog()['features']]
+                                 ^^^^^^^^^^^^^^
+migration/repos/nazdaqAi/legacy/src/nasdaq_ai/features.py:25: in load_catalog
+    catalog = yaml.safe_load(path.read_text(encoding="utf-8"))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml'
+_ ERROR collecting migration/repos/nazdaqAi/legacy/tests/test_g3_1_diagnostics.py _
+migration/repos/nazdaqAi/legacy/tests/test_g3_1_diagnostics.py:14: in <module>
+    REPORT=json.loads((DIR/'python_real_e2e.json').read_text())
+                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E   FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/reports/g3/run_20261017T212507_8119/python_real_e2e.json'
+=========================== short test summary info ============================
+ERROR migration/repos/nazdaqAi/legacy/tests/test_architecture_contract_v19.py
+ERROR migration/repos/nazdaqAi/legacy/tests/test_baselines.py - FileNotFoundE...
+ERROR migration/repos/nazdaqAi/legacy/tests/test_g3_1_diagnostics.py - FileNo...
+!!!!!!!!!!!!!!!!!!! Interrupted: 3 errors during collection !!!!!!!!!!!!!!!!!!!!
+230 tests collected, 3 errors in 1.41s

@@ -1,0 +1,16 @@
+
+==================================== ERRORS ====================================
+_ ERROR collecting migration/repos/nazdaqAi/legacy/tests/test_architecture_contract_v19.py _
+ImportError while importing test module '/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/tests/test_architecture_contract_v19.py'.
+Hint: make sure your test modules/packages have valid Python names.
+Traceback:
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/importlib/__init__.py:90: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+migration/repos/nazdaqAi/legacy/tests/test_architecture_contract_v19.py:2: in <module>
+    from architecture_contract import validate_forecast,validate_baseline_registry,AdmissionError,BASE_MODELS,HORIZONS
+E   ModuleNotFoundError: No module named 'architecture_contract'
+=========================== short test summary info ============================
+ERROR migration/repos/nazdaqAi/legacy/tests/test_architecture_contract_v19.py
+!!!!!!!!!!!!!!!!!!!! Interrupted: 1 error during collection !!!!!!!!!!!!!!!!!!!!
+1 error in 0.98s

@@ -1,0 +1,679 @@
+{
+  "nazdaqAi/legacy/scripts/audit_g3_2_upload.py": [
+    "csv",
+    "numpy",
+    "pathlib",
+    "sklearn"
+  ],
+  "nazdaqAi/legacy/scripts/bootstrap_pinned_qqq.py": [
+    "__future__",
+    "argparse",
+    "base64",
+    "certifi",
+    "dataclasses",
+    "hashlib",
+    "json",
+    "os",
+    "pathlib",
+    "ssl",
+    "sys",
+    "tempfile",
+    "urllib"
+  ],
+  "nazdaqAi/legacy/scripts/build_g3_1_research_dataset.py": [
+    "hashlib",
+    "pathlib",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/scripts/build_g3_2_dataset.py": [
+    "hashlib",
+    "json",
+    "pathlib"
+  ],
+  "nazdaqAi/legacy/scripts/final_g3_4_no_go.py": [
+    "argparse",
+    "pathlib",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/scripts/g3_2_replay_g3_1.py": [
+    "json",
+    "nasdaq_ai",
+    "pathlib"
+  ],
+  "nazdaqAi/legacy/scripts/g3_3_secondary_economic_audit.py": [
+    "__future__",
+    "argparse",
+    "hashlib",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "threadpoolctl"
+  ],
+  "nazdaqAi/legacy/scripts/g3_cli.py": [
+    "argparse",
+    "json",
+    "nasdaq_ai",
+    "pathlib"
+  ],
+  "nazdaqAi/legacy/scripts/knowledge_cli.py": [
+    "__future__",
+    "argparse",
+    "hashlib",
+    "json",
+    "jsonschema",
+    "os",
+    "pathlib",
+    "re",
+    "sys",
+    "tempfile",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/scripts/market_source_audit.py": [
+    "argparse",
+    "csv",
+    "json",
+    "pathlib"
+  ],
+  "nazdaqAi/legacy/scripts/master_evidence.py": [
+    "__future__",
+    "argparse",
+    "pathlib"
+  ],
+  "nazdaqAi/legacy/scripts/package_g3_2_evidence.py": [
+    "datetime",
+    "pathlib",
+    "zipfile"
+  ],
+  "nazdaqAi/legacy/scripts/preflight_native_runtime.py": [
+    "__future__",
+    "argparse",
+    "importlib",
+    "json",
+    "pathlib",
+    "platform",
+    "sys"
+  ],
+  "nazdaqAi/legacy/scripts/release_gate.py": [
+    "__future__",
+    "argparse",
+    "datetime",
+    "hashlib",
+    "json",
+    "math",
+    "nasdaq_ai",
+    "pathlib",
+    "sys"
+  ],
+  "nazdaqAi/legacy/scripts/update_g3_1_master_metadata.py": [
+    "__future__",
+    "hashlib",
+    "pathlib",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/scripts/update_report_index.py": [
+    "hashlib",
+    "pathlib"
+  ],
+  "nazdaqAi/legacy/scripts/verify_g3_1_release_chain.py": [
+    "hashlib",
+    "json",
+    "pandas",
+    "pathlib"
+  ],
+  "nazdaqAi/legacy/scripts/verify_master_v1_2_release_chain.py": [
+    "pathlib",
+    "yaml",
+    "zipfile"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/__init__.py": [],
+  "nazdaqAi/legacy/src/nasdaq_ai/__main__.py": [
+    "cli"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/aeft_formula.py": [
+    "__future__",
+    "bisect",
+    "dataclasses",
+    "datetime",
+    "math",
+    "typing"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/aeft_sec_inventory.py": [
+    "__future__",
+    "argparse",
+    "pathlib"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/backtesting.py": [
+    "__future__",
+    "argparse",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/baselines.py": [
+    "__future__",
+    "argparse",
+    "dataclasses",
+    "datetime",
+    "hashlib",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "sklearn",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/challengers.py": [
+    "__future__",
+    "argparse",
+    "importlib",
+    "json",
+    "lightgbm",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "xgboost",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/cli.py": [
+    "__future__",
+    "argparse",
+    "datetime",
+    "json",
+    "pathlib",
+    "quality",
+    "snapshots",
+    "sys"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/dual_source_backtest.py": [
+    "__future__",
+    "argparse",
+    "hashlib",
+    "io",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "requests"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/ensemble_forward.py": [
+    "__future__",
+    "argparse",
+    "datetime",
+    "hashlib",
+    "joblib",
+    "json",
+    "lightgbm",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "sklearn",
+    "typing",
+    "xgboost"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/executable_targets.py": [
+    "__future__",
+    "nasdaq_ai",
+    "numpy",
+    "pandas"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/features.py": [
+    "__future__",
+    "argparse",
+    "datetime",
+    "hashlib",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/fetch_qqq.py": [
+    "__future__",
+    "argparse",
+    "csv",
+    "datetime",
+    "exchange_calendars",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "yfinance",
+    "zoneinfo"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/g3_1_diagnostics.py": [
+    "__future__",
+    "argparse",
+    "hashlib",
+    "json",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "sklearn",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/g3_2_ablation.py": [
+    "__future__",
+    "argparse",
+    "hashlib",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/g3_2_economics.py": [
+    "__future__",
+    "argparse",
+    "hashlib",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/g3_metrics.py": [
+    "__future__",
+    "hashlib",
+    "json",
+    "math",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scripts",
+    "sklearn",
+    "typing"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/quality.py": [
+    "__future__",
+    "csv",
+    "dataclasses",
+    "datetime",
+    "decimal",
+    "pathlib",
+    "typing"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/real_e2e.py": [
+    "__future__",
+    "argparse",
+    "dataclasses",
+    "datetime",
+    "hashlib",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/real_research.py": [
+    "__future__",
+    "argparse",
+    "datetime",
+    "exchange_calendars",
+    "hashlib",
+    "io",
+    "json",
+    "lightgbm",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "requests",
+    "sklearn",
+    "xgboost"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/regimes.py": [
+    "__future__",
+    "argparse",
+    "dataclasses",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/reward_router.py": [
+    "__future__",
+    "argparse",
+    "datetime",
+    "hashlib",
+    "json",
+    "math",
+    "os",
+    "pathlib",
+    "typing",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/shadow_forward.py": [
+    "__future__",
+    "argparse",
+    "datetime",
+    "exchange_calendars",
+    "hashlib",
+    "json",
+    "math",
+    "nasdaq_ai",
+    "numpy",
+    "os",
+    "pandas",
+    "pathlib",
+    "sklearn",
+    "tempfile"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/snapshots.py": [
+    "__future__",
+    "csv",
+    "datetime",
+    "hashlib",
+    "json",
+    "os",
+    "pathlib",
+    "quality",
+    "tempfile",
+    "typing"
+  ],
+  "nazdaqAi/legacy/tests/test_aeft_formula.py": [
+    "datetime",
+    "json",
+    "nasdaq_ai",
+    "pathlib",
+    "tempfile",
+    "unittest"
+  ],
+  "nazdaqAi/legacy/tests/test_backtesting.py": [
+    "__future__",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/tests/test_baselines.py": [
+    "__future__",
+    "csv",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest",
+    "shutil",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/tests/test_challengers.py": [
+    "__future__",
+    "csv",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pytest",
+    "shutil",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/tests/test_document_inventory.py": [
+    "importlib",
+    "pathlib",
+    "re"
+  ],
+  "nazdaqAi/legacy/tests/test_dual_source_backtest.py": [
+    "__future__",
+    "io",
+    "nasdaq_ai",
+    "pandas",
+    "pytest"
+  ],
+  "nazdaqAi/legacy/tests/test_ensemble_forward.py": [
+    "datetime",
+    "joblib",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest"
+  ],
+  "nazdaqAi/legacy/tests/test_features.py": [
+    "__future__",
+    "datetime",
+    "math",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/tests/test_fetch_qqq.py": [
+    "__future__",
+    "csv",
+    "datetime",
+    "nasdaq_ai",
+    "pandas",
+    "pathlib",
+    "pytest"
+  ],
+  "nazdaqAi/legacy/tests/test_full_e2e_smoke.py": [
+    "__future__",
+    "exchange_calendars",
+    "hashlib",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "scripts"
+  ],
+  "nazdaqAi/legacy/tests/test_g1_regressions.py": [
+    "__future__",
+    "nasdaq_ai",
+    "pandas",
+    "pytest"
+  ],
+  "nazdaqAi/legacy/tests/test_g2_artifact_integrity.py": [
+    "__future__",
+    "hashlib",
+    "json",
+    "nasdaq_ai",
+    "pathlib",
+    "scripts",
+    "subprocess"
+  ],
+  "nazdaqAi/legacy/tests/test_g2_execution_target.py": [
+    "nasdaq_ai",
+    "pandas",
+    "pytest"
+  ],
+  "nazdaqAi/legacy/tests/test_g3_1_diagnostics.py": [
+    "__future__",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest"
+  ],
+  "nazdaqAi/legacy/tests/test_g3_1_release_evidence.py": [
+    "pathlib",
+    "scripts"
+  ],
+  "nazdaqAi/legacy/tests/test_g3_2_experiments.py": [
+    "importlib",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/tests/test_g3_2_reconcile_integration_regression.py": [
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest"
+  ],
+  "nazdaqAi/legacy/tests/test_g3_2_uploaded_real_evidence.py": [
+    "importlib",
+    "json",
+    "pathlib",
+    "pytest",
+    "struct",
+    "zipfile"
+  ],
+  "nazdaqAi/legacy/tests/test_g3_3_secondary_economic_audit.py": [
+    "importlib",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest"
+  ],
+  "nazdaqAi/legacy/tests/test_g3_4_shadow_forward.py": [
+    "datetime",
+    "exchange_calendars",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest"
+  ],
+  "nazdaqAi/legacy/tests/test_g3_metrics.py": [
+    "__future__",
+    "json",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest",
+    "scripts"
+  ],
+  "nazdaqAi/legacy/tests/test_knowledge.py": [
+    "importlib",
+    "json",
+    "jsonschema",
+    "pathlib",
+    "pytest",
+    "subprocess",
+    "sys",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/tests/test_market_source_audit.py": [
+    "csv",
+    "json",
+    "market_source_audit",
+    "pathlib",
+    "sys"
+  ],
+  "nazdaqAi/legacy/tests/test_master_evidence_archive.py": [
+    "__future__",
+    "importlib",
+    "pathlib",
+    "pytest"
+  ],
+  "nazdaqAi/legacy/tests/test_native_preflight.py": [
+    "__future__",
+    "importlib",
+    "json",
+    "pathlib",
+    "types"
+  ],
+  "nazdaqAi/legacy/tests/test_pinned_source_bootstrap.py": [
+    "__future__",
+    "base64",
+    "dataclasses",
+    "hashlib",
+    "json",
+    "pathlib",
+    "pytest",
+    "scripts",
+    "ssl",
+    "sys"
+  ],
+  "nazdaqAi/legacy/tests/test_quality.py": [
+    "datetime",
+    "decimal",
+    "nasdaq_ai",
+    "pytest"
+  ],
+  "nazdaqAi/legacy/tests/test_real_e2e_ledger.py": [
+    "nasdaq_ai",
+    "pandas",
+    "pytest"
+  ],
+  "nazdaqAi/legacy/tests/test_real_research.py": [
+    "__future__",
+    "exchange_calendars",
+    "io",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pathlib",
+    "pytest",
+    "sys"
+  ],
+  "nazdaqAi/legacy/tests/test_regimes.py": [
+    "__future__",
+    "nasdaq_ai",
+    "numpy",
+    "pandas",
+    "pytest"
+  ],
+  "nazdaqAi/legacy/tests/test_release_gate.py": [
+    "json",
+    "pathlib",
+    "scripts"
+  ],
+  "nazdaqAi/legacy/tests/test_reward_router.py": [
+    "copy",
+    "datetime",
+    "json",
+    "nasdaq_ai",
+    "pathlib",
+    "pytest",
+    "yaml"
+  ],
+  "nazdaqAi/legacy/tests/test_snapshots.py": [
+    "csv",
+    "json",
+    "nasdaq_ai",
+    "pathlib",
+    "pytest"
+  ],
+  "nazdaqAi/legacy/src/nasdaq_ai/architecture_contract_v19.py": [
+    "__future__",
+    "datetime",
+    "re"
+  ],
+  "nazdaqAi/legacy/tests/test_architecture_contract_v19.py": [
+    "architecture_contract",
+    "unittest"
+  ],
+  "nazdaqAi/legacy/sun_stage40/shadow_bridge.py": [
+    "argparse",
+    "math",
+    "pathlib"
+  ],
+  "nazdaqAi/legacy/sun_stage40/test_shadow_bridge.py": [
+    "copy",
+    "pytest",
+    "shadow_bridge"
+  ]
+}
