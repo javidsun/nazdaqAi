@@ -34,6 +34,9 @@ def validate_destination(destination: Path, sources: dict[str, Path], repo: Path
     dest = destination.resolve()
     if dest == repo or repo in dest.parents:
         raise ValueError("Backup destination must be outside the Git checkout")
+    receipt = dest / "PRESERVATION_BACKUP_RECEIPT.json"
+    if receipt.exists() or receipt.is_symlink():
+        raise ValueError("Refusing existing backup receipt before any copying")
     for path in sources.values():
         source = path.resolve()
         if source == dest or dest in source.parents:
