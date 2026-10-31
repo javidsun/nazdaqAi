@@ -1,0 +1,39 @@
+protocol: G3-DEV-FROZEN-v1
+frozen_on: 2026-10-17
+asset: QQQ
+purpose: research_only_not_investment_advice
+market_timezone: America/New_York
+dev_folds: [2020, 2021, 2022, 2023, 2024]
+training_start: '2015-01-01'
+final_holdout_start: '2025-01-01'
+final_holdout_status: LOCKED_DO_NOT_TUNE
+horizons_sessions: [1,3,5]
+models: [always_up, unconditional, logistic, xgboost, lightgbm]
+precommitted_strategy:
+  threshold: 0.60
+  fill: next_session_open_after_signal_close
+  exit: open_after_h_full_sessions
+  initial_cash_usd: 10000
+  fee_bps_each_side: 1
+  slippage_bps_each_side: 2
+  no_leverage: true
+  no_short: true
+scoring:
+  classification: [brier, log_loss, roc_auc, accuracy, calibration_ece_10_bins]
+  economic: [net_profit_usd, cagr, sharpe_rf0, sortino_rf0, max_drawdown, calmar, win_rate, profit_factor, annual_linked_returns]
+  sharpe_method: conventional_sqrt_252_uncorrected_for_autocorrelation
+  dividends: adjusted_factor_exdate_proxy_NOT_verified_actual_cash_payment
+acceptance_development_candidate_all:
+  brier_lower_than_training_prevalence_baseline: true
+  net_profit_more_than_buyhold: true
+  sharpe_exceeds_buyhold_by: 0.1
+  drawdown_no_worse_than_buyhold: true
+  completed_round_trips_at_least: 30
+final_approval_requires:
+  - source_byte_sha_and_independent_ledger_pass
+  - no_source_leakage
+  - reproducible_real_Python_run
+  - holdout_single_unbiased_pre_registered_validation
+  - primary_dividends_and_price_source_verified
+  - forward_paper_trading_with_broker_realistic_fills
+prohibition: do_not_optimize_on_holdout_or_claim_profitability_without_evidence

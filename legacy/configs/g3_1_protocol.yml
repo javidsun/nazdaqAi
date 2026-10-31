@@ -1,0 +1,27 @@
+protocol: G3.1-DEV-CALIBRATION-PREREG-v1
+registered_on: '2026-10-18'
+input_artifact: reports/g3/run_20261017T212507_8119/predictions_h{1,3,5}.csv
+input_reference_run: run_20261017T212507_8119
+purpose: diagnostics_and_prequential_probability_calibration_only
+allowed_folds: [2020, 2021, 2022, 2023, 2024]
+calibration_evaluation_years: [2021, 2022, 2023, 2024]
+bootstrap_block_length: 20
+bootstrap_resamples: 3000
+bootstrap_seed: 20261018
+horizons: [1,3,5]
+base_models: [logistic, xgboost, lightgbm]
+methods:
+  - raw
+  - platt_past_oof_logit_C1
+  - isotonic_past_oof
+  - shrink_half_to_past_oof_prevalence
+  - equal_weight_three_model_ensemble
+calibration_train_rule: 'strictly earlier prediction fold; label maturity before first scored date of current year; 2020 never re-scored'
+model_contract: no_retraining_no_feature_change_no_threshold_optimization
+prohibited:
+  - access_2025_plus_holdout
+  - lookahead_labels
+  - backfill_calibration_with_same_year_outcomes
+  - treat_2021_2024_calibrated_metrics_as_untouched_new_holdout
+  - claim_trading_edge_or_economic_results_for_changed_signals_without_prices_and_ledger
+promotion_gate: 'research exploratory only: no automatic model promotion, economic metrics require identical independent replay on original pinned raw bars'

@@ -1,0 +1,29 @@
+protocol: G3.2-DEV-ABLATION-FROZEN-v1
+research_scope: QQQ_2015_2024_ONLY
+created_at: 2026-10-18
+parent: G3.1-DEV-CALIBRATION-PREREG-v1
+horizons: [1,3,5]
+base_models: [logistic, xgboost, lightgbm]
+test_years: [2020,2021,2022,2023,2024]
+feature_subsets:
+  - full
+  - drop_return_1d
+  - drop_return_3d
+  - drop_return_5d
+  - drop_volatility_5d
+  - drop_ma5_gap
+  - drop_intraday_range
+  - drop_volume_ratio5
+threshold: 0.60
+holdout_first_session: '2025-01-01'
+feature_ablation_gate: DIAGNOSTIC_ONLY_NEVER_PROMOTE
+historical_cost_stress:
+  - {name: frozen_1_fee_2_slip, fee_bps_each_side: 1, slippage_bps_each_side: 2}
+  - {name: stress_5_fee_5_slip, fee_bps_each_side: 5, slippage_bps_each_side: 5}
+  - {name: stress_5_fee_10_slip, fee_bps_each_side: 5, slippage_bps_each_side: 10}
+bootstrap_resamples: 1500
+bootstrap_block_sessions: 20
+bootstrap_familywise_comparisons_feature_ablation: 72
+fee_dividend_caveat: price and estimated cash dividends are modeled, not independently vendor-certified
+selection_policy: do_not_promote_or_select_from_reused_development_data
+new_champion_allowed: false

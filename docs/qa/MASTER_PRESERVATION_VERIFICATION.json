@@ -1,0 +1,26 @@
+{
+  "generated_utc": "2026-10-31T12:35:08.996819+00:00",
+  "independent_backup_completed": false,
+  "masters": {
+    "NASDAQ": {
+      "expected_filename": "NASDAQ_AI_MASTER_v1.9.1_SUN_SHADOW_COMPLETE.zip",
+      "member_count": 2430,
+      "sha256": "fc14e40d4e473c113a20a19531cc8f9df6d6e88599885f893a643f04b92d08a7",
+      "size_bytes": 251054440,
+      "source_paths_disclosed": false,
+      "status": "MASTER_SHA256_AND_REQUIRED_MEMBERS_VERIFIED"
+    },
+    "RIFT": {
+      "expected_filename": "RIFT135_Independent_Research_Master_v0.46_2026-10-29_SUN_MARKET.zip",
+      "member_count": 863,
+      "sha256": "0d380991e864078db73662c8bb4a379f37bf01bdc977e733d75a2e80ee441b10",
+      "size_bytes": 451566720,
+      "source_paths_disclosed": false,
+      "status": "MASTER_SHA256_AND_REQUIRED_MEMBERS_VERIFIED"
+    }
+  },
+  "remote_push_completed": false,
+  "schema_version": "1.0",
+  "scope": "PRESERVATION_ONLY_NO_MARKET_TRAINING",
+  "source_config_restored": true
+}

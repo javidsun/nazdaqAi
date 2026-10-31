@@ -1,0 +1,27 @@
+metadata:
+  phase: F7R
+  version: 1.0.0
+  status: research_candidate_not_accepted
+  scope: qqq_daily_1_3_5_sessions_only
+  frozen_before_python_holdout: true
+  tunable_on_2025_2026_holdout: false
+  provenance: pre-registered exploratory config, not fitted using returns
+regime_features:
+  volatility_short_sessions: 20
+  volatility_long_sessions: 60
+  momentum_sessions: 20
+  trailing_peak_sessions: 60
+risk_off_if_any:
+  - volatility_20d_over_60d_gte_1_30_and_momentum_20d_lte_minus_0_02
+  - drawdown_from_60d_peak_lte_minus_0_12
+  - insufficient_lookback_data
+policy:
+  decision_time: completed_session_close_t
+  earliest_possible_entry: next_session_open_t_plus_1
+  when_risk_off: suppress_new_long_entries_only
+  existing_positions: respect_original_exit_schedule
+  do_not_modify: forecast_probability
+  missing_regime_row: reject_signal
+  holdout_start: '2025-01-01'
+  execution_price: dual_source_reconstructed_unadjusted_open_research_proxy
+  target_vs_trading_horizon_mismatch: close_to_close_label_vs_open_to_open_execution

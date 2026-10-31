@@ -1,0 +1,73 @@
+metadata:
+  catalog_id: qqq-daily-core-features
+  version: 0.2.0
+  symbol: QQQ
+  frequency: 1d
+  feature_count: 7
+  scope: historical_daily_ohlcv
+  information_cutoff: "End of session t, after close data are finalized"
+  live_market_feed_verified: false
+  raw_data_policy: "Never treat vendor-adjusted Close as an executable fill price"
+  targets:
+    horizons_sessions: [1, 3, 5]
+    event: "Selected research price series close[t+h] > close[t]; adjustment basis declared per dataset"
+    reference_time: "session t close"
+    label_availability: "No earlier than close of session t+h"
+    label_value: "1 if close[t+h] > close[t], else 0; missing until maturity"
+features:
+  - id: return_1d
+    dtype: float64
+    operation: pct_change
+    parameters: {field: close, periods: 1}
+    formula: "close[t] / close[t-1] - 1"
+    earliest_input_session_offset: -1
+    latest_input_session_offset: 0
+    earliest_valid_row_index: 1
+  - id: return_3d
+    dtype: float64
+    operation: pct_change
+    parameters: {field: close, periods: 3}
+    formula: "close[t] / close[t-3] - 1"
+    earliest_input_session_offset: -3
+    latest_input_session_offset: 0
+    earliest_valid_row_index: 3
+  - id: return_5d
+    dtype: float64
+    operation: pct_change
+    parameters: {field: close, periods: 5}
+    formula: "close[t] / close[t-5] - 1"
+    earliest_input_session_offset: -5
+    latest_input_session_offset: 0
+    earliest_valid_row_index: 5
+  - id: volatility_5d
+    dtype: float64
+    operation: rolling_std_pct_change
+    parameters: {field: close, change_periods: 1, window: 5, ddof: 1}
+    formula: "sample_std(pct_change(close,1)[t-4:t])"
+    earliest_input_session_offset: -5
+    latest_input_session_offset: 0
+    earliest_valid_row_index: 5
+  - id: ma5_gap
+    dtype: float64
+    operation: price_to_sma_gap
+    parameters: {field: close, window: 5}
+    formula: "close[t] / mean(close[t-4:t]) - 1"
+    earliest_input_session_offset: -4
+    latest_input_session_offset: 0
+    earliest_valid_row_index: 4
+  - id: intraday_range
+    dtype: float64
+    operation: high_low_range_ratio
+    parameters: {high: high, low: low, denominator: close}
+    formula: "(high[t] - low[t]) / close[t]"
+    earliest_input_session_offset: 0
+    latest_input_session_offset: 0
+    earliest_valid_row_index: 0
+  - id: volume_ratio5
+    dtype: float64
+    operation: volume_to_rolling_mean
+    parameters: {field: volume, window: 5}
+    formula: "volume[t] / mean(volume[t-4:t])"
+    earliest_input_session_offset: -4
+    latest_input_session_offset: 0
+    earliest_valid_row_index: 4
