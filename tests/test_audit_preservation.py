@@ -75,3 +75,15 @@ def test_missing_critical_member_blocked(tmp_path, monkeypatch):
     report = audit_tool.audit(originals, {})
     assert not report["all_primary_archives_verified"]
     assert report["artifacts"][1]["primary"]["reason"] == "MISSING_CRITICAL_MEMBERS"
+
+
+def test_verified_browser_renamed_archive_is_accepted(tmp_path, monkeypatch):
+    originals = fixture(tmp_path, monkeypatch)
+    original = originals["NASDAQ"]
+    renamed = original.with_name(original.stem + " (1).zip")
+    original.rename(renamed)
+    originals["NASDAQ"] = renamed
+    report = audit_tool.audit(originals, {}, crc=False)
+    assert report["all_primary_archives_verified"] is True
+    assert report["artifacts"][0]["primary"]["download_name_variant"] is True
+    assert report["artifacts"][0]["primary"]["sha256_verified"] is True
