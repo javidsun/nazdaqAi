@@ -46,7 +46,7 @@ def test_reject_invalid_original_master_sha(tmp_path, monkeypatch):
 
 def test_reject_embedded_private_key(tmp_path, monkeypatch):
     repo, source = prepare(tmp_path, monkeypatch, {
-        "configs/feature_catalog.yml": b"-----BEGIN PRIVATE KEY-----\nFAKE\n"
+        "configs/feature_catalog.yml": b"-----BEGIN " + b"PRIVATE KEY-----\nFAKE\n"
     })
     with pytest.raises(ValueError, match="Possible embedded credential"):
         mod.recover(source, repo)
