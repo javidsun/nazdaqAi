@@ -1,0 +1,22 @@
+release: '1.9.1'
+parent_lineage: '/NASDAQ_AI_Master/NASDAQ_AI_MASTER_v1.9.0_ARCHITECTURE_DESIGN_COMPLETE.zip'
+user_approved:
+  independent_fifth_model: SUN
+  core_models: [logistic_regression, xgboost, lightgbm, random_forest]
+  horizons_sessions: [1, 3, 5]
+  core_model_weights: [0.25, 0.25, 0.25, 0.25]
+  sun_weight: 0
+  sun_mode: SHADOW_ONLY
+  separate_masters: true
+  2025_plus_is_not_fresh_holdout: true
+experiment_status:
+  trained_SUN: true
+  directional_advantage: not_demonstrated
+  mathematical_novelty: not_claimed
+  fresh_forward_cohort: absent
+  actual_historical_PIT: unverified
+  rl_trained: false
+  financial_slm_trained: false
+  live_trading: forbidden
+calibration: retain_raw_and_calibrated_never_assume_improvement
+historical_files: immutable_additive_release_only
