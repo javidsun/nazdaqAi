@@ -30,6 +30,15 @@ if receipt_path.exists():
  assert receipt['status'] == 'RESTORED_FROM_VERIFIED_MASTER_NOT_COMMITTED'
  assert receipt['master_sha256'] == 'fc14e40d4e473c113a20a19531cc8f9df6d6e88599885f893a643f04b92d08a7'
  assert len(receipt['restored']) == 13, 'Expected exact 12 config files plus pyproject'
+ expected_restore_names = {
+  'legacy/configs/' + file_name for file_name in (
+   'f0.json', 'f3_baselines.yml', 'f4_challengers.yml', 'f5_backtest.yml',
+   'f7r_regime.yml', 'feature_catalog.yml', 'g3_1_protocol.yml',
+   'g3_2_protocol.yml', 'g3_4_shadow_protocol.yml', 'g3_protocol.yml',
+   'reward_protocol_four_models_v1.yml', 'reward_protocol_v1.yml'
+  )
+ } | {'legacy/pyproject.toml'}
+ assert {x['destination'] for x in receipt['restored']} == expected_restore_names
  for restored in receipt['restored']:
   destination = restored['destination']
   assert destination.startswith('legacy/configs/') or destination == 'legacy/pyproject.toml'
