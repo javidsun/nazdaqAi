@@ -1,0 +1,28 @@
+schema_version: '1.0'
+as_of: '2026-10-25'
+master_source: 'NASDAQ_AI_MASTER_v1.7.0_COMPLETE.zip'
+release: '1.8.0'
+objective: 'Build and test custom AEF-T formula first; standard models are parallel comparison/integration tracks'
+objective_status: USER_APPROVED
+scope:
+  horizons_trading_sessions: [1, 3, 5]
+  parallel_models: [LogisticRegression, XGBoost, LightGBM, RandomForest]
+  ensemble_policy: parallel_no_exclusive_champion
+formula:
+  status: HYPOTHESIS_UNPROVEN
+  event_score: 'C*N*R*S'
+  memory: 'sum over verified available events in last 5 trading sessions'
+  kernel: 'normalized immediate exponential + signed delayed peak'
+  probability: 'sigmoid(b + sum(alpha_i*theta_i*V_i) + sum(gamma_ik*V_i*V_k))'
+data:
+  sec_metadata: INVENTORY_NOT_SCORED
+  fire: RELATION_EXTRACTION_SUPERVISION_ONLY
+  qqq_price_labels: NOT_PROVIDED_FOR_NEW_AEFT_EVALUATION
+  future_data_leakage: FORBIDDEN
+  unknown_availability: BLOCK
+execution:
+  no_trading: true
+  no_auto_promotion: true
+  no_synthetic_results_as_real: true
+  one_master_only: true
+  full_real_aeft_test: NOT_YET_RUN

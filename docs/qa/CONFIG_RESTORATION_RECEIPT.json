@@ -1,0 +1,85 @@
+{
+  "master_name": "NASDAQ_AI_MASTER_v1.9.1_SUN_SHADOW_COMPLETE.zip",
+  "master_sha256": "fc14e40d4e473c113a20a19531cc8f9df6d6e88599885f893a643f04b92d08a7",
+  "restored": [
+    {
+      "bytes": 317,
+      "destination": "legacy/configs/f0.json",
+      "original_member": "NASDAQ_AI_MASTER_v1.8.0/project/configs/f0.json",
+      "sha256": "fcd3b5b46815e42c1139bbd0bfdeda903dbebd37d2352971fc8ce57d4f9c7d3b"
+    },
+    {
+      "bytes": 946,
+      "destination": "legacy/configs/f3_baselines.yml",
+      "original_member": "NASDAQ_AI_MASTER_v1.8.0/project/configs/f3_baselines.yml",
+      "sha256": "ad33c9c198864f45d0fae0c1974f9add3cb72590e9550ac393cd0989d60a011c"
+    },
+    {
+      "bytes": 909,
+      "destination": "legacy/configs/f4_challengers.yml",
+      "original_member": "NASDAQ_AI_MASTER_v1.8.0/project/configs/f4_challengers.yml",
+      "sha256": "24a31c2869b8bb23e1b0d138c15c5f5b1012ada410ef1b1764f5e130226d93d1"
+    },
+    {
+      "bytes": 901,
+      "destination": "legacy/configs/f5_backtest.yml",
+      "original_member": "NASDAQ_AI_MASTER_v1.8.0/project/configs/f5_backtest.yml",
+      "sha256": "2fddb25ba96db8cf51707008af9e97e1404dec786a14dbbaa5d4e21d55a3184e"
+    },
+    {
+      "bytes": 1033,
+      "destination": "legacy/configs/f7r_regime.yml",
+      "original_member": "NASDAQ_AI_MASTER_v1.8.0/project/configs/f7r_regime.yml",
+      "sha256": "2986e3b5f38456604079ee95c47fee15391ea2f0796ecfb98f597ee4a804d878"
+    },
+    {
+      "bytes": 2562,
+      "destination": "legacy/configs/feature_catalog.yml",
+      "original_member": "NASDAQ_AI_MASTER_v1.8.0/project/configs/feature_catalog.yml",
+      "sha256": "31494ffd165deb742a30f9117b1856b47c7c32c0283838ba8c7dd5c7f1da49e7"
+    },
+    {
+      "bytes": 1275,
+      "destination": "legacy/configs/g3_1_protocol.yml",
+      "original_member": "NASDAQ_AI_MASTER_v1.8.0/project/configs/g3_1_protocol.yml",
+      "sha256": "c72c45da04e6b019eba220a90bd0d070ecd2cfa2859228ea1c3560fff601de47"
+    },
+    {
+      "bytes": 1092,
+      "destination": "legacy/configs/g3_2_protocol.yml",
+      "original_member": "NASDAQ_AI_MASTER_v1.8.0/project/configs/g3_2_protocol.yml",
+      "sha256": "88bea94c468b73047c93978ea0193254f5592647802a2ff99b28c2ab9ed14d54"
+    },
+    {
+      "bytes": 1510,
+      "destination": "legacy/configs/g3_4_shadow_protocol.yml",
+      "original_member": "NASDAQ_AI_MASTER_v1.8.0/project/configs/g3_4_shadow_protocol.yml",
+      "sha256": "49ca2566e1bd6f0c95052b5e04e06a28b4af09c8a42360bd2d2f3359363d9fa8"
+    },
+    {
+      "bytes": 1578,
+      "destination": "legacy/configs/g3_protocol.yml",
+      "original_member": "NASDAQ_AI_MASTER_v1.8.0/project/configs/g3_protocol.yml",
+      "sha256": "b758d43c1eccb8a5ddf7f01cad198f5b6f81a6973fe1e903f7835eb83d3e3950"
+    },
+    {
+      "bytes": 480,
+      "destination": "legacy/configs/reward_protocol_four_models_v1.yml",
+      "original_member": "NASDAQ_AI_MASTER_v1.8.0/project/configs/reward_protocol_four_models_v1.yml",
+      "sha256": "3b58d2773b2126e7e3f2c04d18dbd466d476ffd33c7164bd85cc56fb096b1761"
+    },
+    {
+      "bytes": 704,
+      "destination": "legacy/configs/reward_protocol_v1.yml",
+      "original_member": "NASDAQ_AI_MASTER_v1.8.0/project/configs/reward_protocol_v1.yml",
+      "sha256": "cb904e73bcb19187e3b295567aebcc47ec59ca61fc0e6868454d8026222babdd"
+    },
+    {
+      "bytes": 1110,
+      "destination": "legacy/pyproject.toml",
+      "original_member": "NASDAQ_AI_MASTER_v1.8.0/project/pyproject.toml",
+      "sha256": "1244726c79e5fde2fd329f17bd9493f422d439e27c0efcea0566940448b18a7f"
+    }
+  ],
+  "status": "RESTORED_FROM_VERIFIED_MASTER_NOT_COMMITTED"
+}

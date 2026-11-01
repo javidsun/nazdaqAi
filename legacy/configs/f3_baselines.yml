@@ -1,0 +1,30 @@
+metadata:
+  version: 0.3.0
+  phase: F3
+  horizons_sessions: [1, 3, 5]
+  scope: OFFLINE_RESEARCH_ONLY
+  primary_goal: calibration_and_out_of_sample_baseline_comparison
+  not_in_scope: [xgboost, lightgbm, backtest_pnl, broker_execution, live_trading]
+  labels_available_only_after_target_end: true
+validation:
+  holdout_fraction: 0.20
+  min_initial_train: 35
+  test_window_sessions: 7
+  step_sessions: 7
+  label_purge_rule: "training target_end_session must be strictly earlier than first test feature session"
+  min_train_class_count_for_logistic: 2
+model:
+  seed: 37
+  max_iter: 2000
+  C: 1.0
+  prior_smoothing_alpha: 1.0
+calibration:
+  strategy: none
+  # Optional: temporal_platt, trained only on inner chronological validation tail.
+  minimum_calibration_rows: 15
+  minimum_base_training_rows: 25
+  train_fraction_for_calibrator: 0.25
+reporting:
+  reliability_bins: 5
+  fixed_prediction_cutoff: 0.5
+  selection_or_live_promotion_allowed: false

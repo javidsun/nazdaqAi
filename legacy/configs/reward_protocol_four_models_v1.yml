@@ -1,0 +1,16 @@
+schema: NASDAQ_AI_REWARD_ROUTER_V1
+mode: RESEARCH_SHADOW_ONLY
+horizons: [1, 3, 5]
+active_models: [lightgbm, logistic, random_forest, xgboost]
+planned_models: []
+minimum_common_matured_sessions: 30
+recent_window_sessions: 120
+decay_per_session: 0.98
+temperature: 0.12
+minimum_weight: 0.10
+maximum_weight: 0.55
+minimum_long_votes: 2
+consensus_weight_threshold: 0.70
+broker_orders_enabled: false
+auto_promotion_enabled: false
+holdout_policy: never_use_2025_2026_backfill_for_rewards

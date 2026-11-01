@@ -1,0 +1,35 @@
+protocol: G3.4-FORWARD-SHADOW-FROZEN-v1
+as_of: '2026-10-18'
+asset: QQQ
+status: ENGINEERING_READY_NOT_FORWARD_FINANCIALLY_VALIDATED
+selection_origin: REUSED_AND_ADAPTIVELY_EXPLORED_2020_2024_DEVELOPMENT
+candidate:
+  id: G3_4_SHADOW_LOGISTIC_H3_DROP_RETURN_5D
+  engine: logistic
+  horizon_sessions: 3
+  omitted_feature: return_5d
+  probability_threshold: 0.60
+  chosen_because: exploratory_DEV_high_sharpe_and_lower_drawdown_NOT_confirmed_by_multiplicity
+  champion_status: NOT_APPROVED
+freeze:
+  train_only_through: '2024-12-31'
+  require_original_git_blob_sha_verification: true
+  external_model_artifact: SHADOW_SNAPSHOT_JSON_SHA256_VERSIONED
+  never_retrain_frozen_model_automatically: true
+forward:
+  first_eligible_session: '2026-10-19'
+  only_completed_new_sessions_after_actual_model_freeze: true
+  market_feed: EXPLICIT_FRESH_ADJUSTED_OHLCV_CSV_PROVENANCE_REQUIRED
+  validate_nyse_calendar: true
+  tamper_evident_append_only_signal_log: true
+  do_not_backfill_2025_or_earlier_2026: true
+  no_historical_holdout_model_scoring: true
+  no_auto_order_submission: true
+  no_auto_champion_promotion: true
+  no_auto_self_training: true
+statistical_qualification:
+  current_72_variant_reused_dev_max_test_pvalue_block20: 0.8267173282671733
+  statistically_approved_champions: 0
+  prospective_observations_available_in_master: 0
+  pass_requires: [new_prospective_paper_returns,realistic_execution_dividend_audit,predeclared_risk_probability_acceptance]
+decision: NO_GO_FOR_AUTONOMOUS_TRADING_AND_MODEL_PROMOTION

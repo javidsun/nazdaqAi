@@ -1,0 +1,30 @@
+metadata:
+  version: '0.5.0'
+  phase: F5
+  horizons_sessions: [1, 3, 5]
+  research_only: true
+  no_final_holdout_scoring: true
+  data_kind_required: synthetic
+  auto_model_promotion: false
+execution:
+  signal_availability: after_session_close
+  entry: next_available_session_open
+  exit: open_after_h_full_sessions
+  mode: long_or_cash
+  allow_shorting: false
+  allow_leverage: false
+  allow_fractional_shares: true
+  allow_same_open_exit_and_reentry: false
+  starting_cash: 10000.0
+  probability_threshold: 0.60
+  order_fee_bps: 1.0
+  per_side_slippage_bps: 2.0
+  prices: raw_unadjusted_or_synthetic_only
+strategy:
+  candidates: [always_up, always_down, unconditional, logistic, xgboost, lightgbm]
+  auto_choose_winner: false
+reporting:
+  minimum_trades_for_profit_claim: null
+  economic_profitability_verified: false
+  final_holdout_scored: false
+  require_verified_real_data_for_market_claim: true

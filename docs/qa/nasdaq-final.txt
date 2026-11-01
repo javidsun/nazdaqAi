@@ -1,0 +1,278 @@
+.........................................................FFFFFF.F....... [ 74%]
+.........................                                                [100%]
+=================================== FAILURES ===================================
+_________ test_labels_use_next_open_and_are_matured_not_close_close[1] _________
+
+h = 1
+
+    @pytest.mark.parametrize('h',[1,3,5])
+    def test_labels_use_next_open_and_are_matured_not_close_close(h):
+        adjusted,raw=_frames()
+>       data=make_execution_aligned_datasets(adjusted,raw,fee_bps=0,slippage_bps=0)[h]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+legacy/tests/test_g2_execution_target.py:23: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+legacy/src/nasdaq_ai/executable_targets.py:41: in make_execution_aligned_datasets
+    features = build_features(observed_adjusted, load_catalog())
+                                                 ^^^^^^^^^^^^^^
+legacy/src/nasdaq_ai/features.py:25: in load_catalog
+    catalog = yaml.safe_load(path.read_text(encoding="utf-8"))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+_________ test_labels_use_next_open_and_are_matured_not_close_close[3] _________
+
+h = 3
+
+    @pytest.mark.parametrize('h',[1,3,5])
+    def test_labels_use_next_open_and_are_matured_not_close_close(h):
+        adjusted,raw=_frames()
+>       data=make_execution_aligned_datasets(adjusted,raw,fee_bps=0,slippage_bps=0)[h]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+legacy/tests/test_g2_execution_target.py:23: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+legacy/src/nasdaq_ai/executable_targets.py:41: in make_execution_aligned_datasets
+    features = build_features(observed_adjusted, load_catalog())
+                                                 ^^^^^^^^^^^^^^
+legacy/src/nasdaq_ai/features.py:25: in load_catalog
+    catalog = yaml.safe_load(path.read_text(encoding="utf-8"))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+_________ test_labels_use_next_open_and_are_matured_not_close_close[5] _________
+
+h = 5
+
+    @pytest.mark.parametrize('h',[1,3,5])
+    def test_labels_use_next_open_and_are_matured_not_close_close(h):
+        adjusted,raw=_frames()
+>       data=make_execution_aligned_datasets(adjusted,raw,fee_bps=0,slippage_bps=0)[h]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+legacy/tests/test_g2_execution_target.py:23: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+legacy/src/nasdaq_ai/executable_targets.py:41: in make_execution_aligned_datasets
+    features = build_features(observed_adjusted, load_catalog())
+                                                 ^^^^^^^^^^^^^^
+legacy/src/nasdaq_ai/features.py:25: in load_catalog
+    catalog = yaml.safe_load(path.read_text(encoding="utf-8"))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+________ test_future_changes_may_change_labels_but_never_past_features _________
+
+    def test_future_changes_may_change_labels_but_never_past_features():
+        adjusted,raw=_frames()
+>       before=make_execution_aligned_datasets(adjusted,raw)[1]
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+legacy/tests/test_g2_execution_target.py:31: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+legacy/src/nasdaq_ai/executable_targets.py:41: in make_execution_aligned_datasets
+    features = build_features(observed_adjusted, load_catalog())
+                                                 ^^^^^^^^^^^^^^
+legacy/src/nasdaq_ai/features.py:25: in load_catalog
+    catalog = yaml.safe_load(path.read_text(encoding="utf-8"))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+__________ test_overlapping_label_must_not_be_available_at_fold_start __________
+
+    def test_overlapping_label_must_not_be_available_at_fold_start():
+        adjusted,raw=_frames()
+>       data=make_execution_aligned_datasets(adjusted,raw)[5]
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+legacy/tests/test_g2_execution_target.py:41: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+legacy/src/nasdaq_ai/executable_targets.py:41: in make_execution_aligned_datasets
+    features = build_features(observed_adjusted, load_catalog())
+                                                 ^^^^^^^^^^^^^^
+legacy/src/nasdaq_ai/features.py:25: in load_catalog
+    catalog = yaml.safe_load(path.read_text(encoding="utf-8"))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+___________________ test_cost_can_flip_label_from_up_to_down ___________________
+
+    def test_cost_can_flip_label_from_up_to_down():
+        adjusted,raw=_frames()
+        raw['open']=100.
+        raw.iloc[7,0]=100.01
+>       no_cost=make_execution_aligned_datasets(adjusted,raw,fee_bps=0,slippage_bps=0)[1]
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+legacy/tests/test_g2_execution_target.py:52: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+legacy/src/nasdaq_ai/executable_targets.py:41: in make_execution_aligned_datasets
+    features = build_features(observed_adjusted, load_catalog())
+                                                 ^^^^^^^^^^^^^^
+legacy/src/nasdaq_ai/features.py:25: in load_catalog
+    catalog = yaml.safe_load(path.read_text(encoding="utf-8"))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+______________ test_dividend_received_only_if_held_across_ex_date ______________
+
+    def test_dividend_received_only_if_held_across_ex_date():
+        adjusted, raw = _frames()
+        raw['open'] = 100.
+        raw.loc[raw.index[6], 'dividend_estimated_at_ex_date'] = 1.
+        raw.loc[raw.index[7], 'dividend_estimated_at_ex_date'] = 2.
+>       outcomes = make_execution_aligned_datasets(adjusted, raw, fee_bps=0, slippage_bps=0)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+legacy/tests/test_g2_execution_target.py:69: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+legacy/src/nasdaq_ai/executable_targets.py:41: in make_execution_aligned_datasets
+    features = build_features(observed_adjusted, load_catalog())
+                                                 ^^^^^^^^^^^^^^
+legacy/src/nasdaq_ai/features.py:25: in load_catalog
+    catalog = yaml.safe_load(path.read_text(encoding="utf-8"))
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1027: in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+self = PosixPath('/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml')
+mode = 'r', buffering = -1, encoding = 'utf-8', errors = None, newline = None
+
+    def open(self, mode='r', buffering=-1, encoding=None,
+             errors=None, newline=None):
+        """
+        Open the file pointed to by this path and return a file object, as
+        the built-in open() function does.
+        """
+        if "b" not in mode:
+            encoding = io.text_encoding(encoding)
+>       return io.open(self, mode, buffering, encoding, errors, newline)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+E       FileNotFoundError: [Errno 2] No such file or directory: '/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi/legacy/configs/feature_catalog.yml'
+
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/pathlib.py:1013: FileNotFoundError
+=========================== short test summary info ============================
+FAILED legacy/tests/test_g2_execution_target.py::test_labels_use_next_open_and_are_matured_not_close_close[1]
+FAILED legacy/tests/test_g2_execution_target.py::test_labels_use_next_open_and_are_matured_not_close_close[3]
+FAILED legacy/tests/test_g2_execution_target.py::test_labels_use_next_open_and_are_matured_not_close_close[5]
+FAILED legacy/tests/test_g2_execution_target.py::test_future_changes_may_change_labels_but_never_past_features
+FAILED legacy/tests/test_g2_execution_target.py::test_overlapping_label_must_not_be_available_at_fold_start
+FAILED legacy/tests/test_g2_execution_target.py::test_cost_can_flip_label_from_up_to_down
+FAILED legacy/tests/test_g2_execution_target.py::test_dividend_received_only_if_held_across_ex_date
+7 failed, 90 passed in 1.54s

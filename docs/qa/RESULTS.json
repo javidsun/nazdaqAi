@@ -1,0 +1,70 @@
+{
+  "date_utc": "2026-10-31",
+  "scope": "SOURCE_ONLY_ENGINEERING_NOT_MARKET_TRAINING",
+  "commands": [
+    {
+      "command": "/workspace/scratch/a92a4fc72cde/migration/venv/bin/python tools/validate_migration.py",
+      "cwd": "/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi",
+      "exit_code": 0,
+      "status": "PASS",
+      "output_file": "tracked-safety.txt",
+      "output": "PASS tracked-file safety, syntax and byte identity: 182 legacy files\n"
+    },
+    {
+      "command": "/workspace/scratch/a92a4fc72cde/migration/venv/bin/python tools/run_source_tests.py",
+      "cwd": "/workspace/scratch/a92a4fc72cde/migration/repos/nazdaqAi",
+      "exit_code": 0,
+      "status": "PASS",
+      "output_file": "unit-suite.txt",
+      "output": ".........................................................ssssss.s....... [ 74%]\n.........................                                                [100%]\n90 passed, 7 skipped in 1.36s\n"
+    }
+  ],
+  "zip_audit": "PASS",
+  "legacy_python_compilation": {
+    "status": "PASS",
+    "files": 79
+  },
+  "shell_syntax": {
+    "status": "PASS",
+    "files": 10
+  },
+  "security": "No candidate secrets or restricted binaries found; regex coverage is limited. See SOURCE_MIGRATION.md.",
+  "historical_training": {
+    "status": "BLOCKED",
+    "reason": "Market data, original checkpoints, registries and full historical artifacts absent."
+  },
+  "full_legacy_suite": {
+    "status": "BLOCKED",
+    "reason": "Missing configs/schemas/reports/datasets; only named offline tests run."
+  },
+  "historical_source_scripts": {
+    "status": "SKIPPED",
+    "reason": "No ingestion, release-builder or market training script invoked."
+  },
+  "initial_collection": {
+    "status": "FAIL",
+    "observed": "230 collected, 3 collection errors",
+    "log": "nasdaq-collection.txt",
+    "causes": [
+      "bare architecture_contract import mismatches architecture_contract_v19.py",
+      "configs/feature_catalog.yml absent",
+      "reports/g3/run_20261017T212507_8119/python_real_e2e.json absent"
+    ]
+  },
+  "expanded_initial_execution": {
+    "status": "FAIL",
+    "passed": 90,
+    "failed": 7,
+    "reason": "All seven failures require missing feature_catalog.yml. No catalog invented. CI explicitly skips those cases.",
+    "log": "nasdaq-final.txt"
+  },
+  "import_adapter": {
+    "status": "PASS",
+    "scope": "Test process only: architecture_contract aliases existing nasdaq_ai.architecture_contract_v19; original source unchanged."
+  },
+  "environment_creation": {
+    "command": "python -m venv --system-site-packages migration/venv; migration/venv/bin/python -m pip install pytest==9.2.0 xgboost==3.4.1 lightgbm==4.7.0 exchange_calendars==4.13.2 jsonschema",
+    "status": "PASS",
+    "note": "Isolated venv reuses preinstalled scientific packages; exact versions in ENVIRONMENT.json. CI requirements are explicit."
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "phase": "F0",
+  "symbol": "QQQ",
+  "provider": "local_csv",
+  "fixture": "data/fixtures/qqq_synthetic.csv",
+  "data_kind": "synthetic",
+  "adjustment_policy": "raw and adjusted closes, if both provided",
+  "market_data_download": false,
+  "expected_sessions": 10,
+  "expected_quality": "PASSED_F0_SCHEMA_ONLY"
+}
