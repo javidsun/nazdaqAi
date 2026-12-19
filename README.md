@@ -1,5 +1,7 @@
 # NASDAQ AI
 
+**Author** · [Javid Shamsi](https://github.com/javidsun)
+
 Private research and engineering workspace for QQQ forecasting at **1, 3 and 5 trading-day horizons**.
 
 ## Current baseline
@@ -19,3 +21,7 @@ See `docs/MIGRATION_RUNBOOK.md` and `manifests/MASTER_RELEASES.json` in the boot
 
 
 See `docs/SOURCE_MIGRATION.md`, `docs/qa/RESULTS.json` and `manifests/SOURCE_MIGRATION.json` for the current migration evidence.
+
+## Copyright
+
+Copyright © 2026 [Javid Shamsi](https://github.com/javidsun). All rights reserved.
